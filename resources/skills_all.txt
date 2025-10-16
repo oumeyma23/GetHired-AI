@@ -1,0 +1,532 @@
+# General / all domains skills (multilingual)
+
+# === SOFT SKILLS (EN) ===
+communication
+leadership
+teamwork
+team management
+collaboration
+problem solving
+critical thinking
+analytical thinking
+creative thinking
+adaptability
+flexibility
+time management
+organization
+organizational skills
+multitasking
+attention to detail
+initiative
+self-motivation
+work ethic
+interpersonal skills
+conflict resolution
+emotional intelligence
+stress management
+decision making
+strategic thinking
+active listening
+empathy
+customer service
+client relations
+relationship building
+networking
+presentation
+public speaking
+presentation skills
+negotiation
+persuasion
+influencing
+mentoring
+coaching
+training
+facilitation
+
+# === BUSINESS SKILLS (EN) ===
+project management
+program management
+agile
+scrum
+kanban
+lean
+six sigma
+change management
+stakeholder management
+vendor management
+budget management
+financial analysis
+business analysis
+requirements gathering
+process improvement
+business intelligence
+strategy
+strategic planning
+business development
+market research
+competitive analysis
+risk management
+quality assurance
+quality control
+compliance
+audit
+reporting
+data analysis
+data visualization
+statistical analysis
+forecasting
+modeling
+optimization
+
+# === SALES & MARKETING (EN) ===
+sales
+account management
+key account management
+b2b sales
+b2c sales
+cold calling
+lead generation
+prospecting
+sales funnel
+crm
+salesforce
+marketing
+digital marketing
+content marketing
+social media marketing
+email marketing
+seo
+sem
+ppc
+google ads
+facebook ads
+linkedin ads
+google analytics
+branding
+product marketing
+market segmentation
+customer acquisition
+customer retention
+growth hacking
+conversion optimization
+a/b testing
+
+# === MICROSOFT OFFICE & PRODUCTIVITY (EN) ===
+microsoft office
+ms office
+excel
+advanced excel
+powerpoint
+word
+outlook
+onenote
+ms teams
+microsoft teams
+sharepoint
+power bi
+power automate
+power apps
+power platform
+visio
+project
+ms project
+access
+vba
+macros
+pivot tables
+vlookup
+formulas
+data entry
+typing
+
+# === DATA & ANALYTICS TOOLS (EN) ===
+tableau
+power bi
+looker
+qlik
+qlikview
+qlik sense
+sisense
+domo
+metabase
+google data studio
+sql
+nosql
+postgresql
+mysql
+sqlite
+oracle
+sql server
+excel
+google sheets
+spss
+sas
+stata
+r
+python
+data mining
+data cleaning
+etl
+data warehousing
+olap
+bi tools
+reporting tools
+dashboards
+kpis
+metrics
+analytics
+
+# === LANGUAGES (EN) ===
+english
+french
+spanish
+german
+italian
+portuguese
+mandarin
+chinese
+cantonese
+japanese
+korean
+arabic
+russian
+dutch
+swedish
+norwegian
+danish
+polish
+turkish
+hindi
+urdu
+bengali
+vietnamese
+thai
+bilingual
+trilingual
+multilingual
+
+# === CERTIFICATIONS & STANDARDS (EN) ===
+pmp
+prince2
+agile certified
+scrum master
+csm
+psm
+product owner
+cspo
+pspo
+itil
+iso 9001
+iso 27001
+six sigma
+lean six sigma
+green belt
+black belt
+pmi
+
+# === INDUSTRY-SPECIFIC (EN) ===
+healthcare
+medical
+clinical
+pharmaceutical
+hipaa
+hospitality
+hotel management
+event planning
+retail
+manufacturing
+supply chain
+logistics
+procurement
+inventory management
+warehouse management
+e-commerce
+real estate
+finance
+accounting
+bookkeeping
+quickbooks
+sap
+erp
+crm
+hrms
+payroll
+recruitment
+talent acquisition
+human resources
+hr
+legal
+contract management
+compliance
+regulatory
+
+# === CREATIVE & DESIGN (EN) ===
+adobe photoshop
+photoshop
+illustrator
+indesign
+adobe creative suite
+adobe xd
+figma
+sketch
+canva
+graphic design
+ui design
+ux design
+ui/ux
+prototyping
+wireframing
+video editing
+premiere pro
+after effects
+final cut pro
+animation
+3d modeling
+cad
+autocad
+solidworks
+blender
+unity
+unreal engine
+game design
+
+# === SOFT SKILLS (FR) ===
+communication
+leadership
+travail d'équipe
+travail en équipe
+collaboration
+résolution de problèmes
+pensée critique
+pensée analytique
+créativité
+adaptabilité
+flexibilité
+gestion du temps
+organisation
+multitâche
+souci du détail
+initiative
+autonomie
+éthique de travail
+compétences interpersonnelles
+résolution de conflits
+intelligence émotionnelle
+gestion du stress
+prise de décision
+pensée stratégique
+écoute active
+empathie
+service client
+relation client
+construction de relations
+réseautage
+présentation
+prise de parole en public
+négociation
+persuasion
+influence
+mentorat
+coaching
+formation
+facilitation
+
+# === BUSINESS SKILLS (FR) ===
+gestion de projet
+gestion de programme
+agile
+scrum
+kanban
+lean
+six sigma
+gestion du changement
+gestion des parties prenantes
+gestion des fournisseurs
+gestion budgétaire
+analyse financière
+analyse commerciale
+recueil des exigences
+amélioration des processus
+intelligence économique
+stratégie
+planification stratégique
+développement commercial
+étude de marché
+analyse concurrentielle
+gestion des risques
+assurance qualité
+contrôle qualité
+conformité
+audit
+rapporting
+analyse de données
+visualisation de données
+analyse statistique
+prévision
+modélisation
+optimisation
+
+# === SALES & MARKETING (FR) ===
+vente
+gestion de comptes
+gestion de comptes clés
+vente b2b
+vente b2c
+prospection téléphonique
+génération de leads
+prospection
+entonnoir de vente
+crm
+salesforce
+marketing
+marketing digital
+marketing de contenu
+marketing des médias sociaux
+email marketing
+référencement
+seo
+sem
+ppc
+google ads
+facebook ads
+linkedin ads
+google analytics
+image de marque
+branding
+marketing produit
+segmentation de marché
+acquisition client
+rétention client
+growth hacking
+optimisation de conversion
+test a/b
+
+# === MICROSOFT OFFICE & PRODUCTIVITY (FR) ===
+microsoft office
+ms office
+excel
+excel avancé
+powerpoint
+word
+outlook
+onenote
+ms teams
+microsoft teams
+sharepoint
+power bi
+power automate
+power apps
+power platform
+visio
+project
+ms project
+access
+vba
+macros
+tableaux croisés dynamiques
+recherchev
+formules
+saisie de données
+frappe
+
+# === DATA & ANALYTICS TOOLS (FR) ===
+tableau
+power bi
+looker
+qlik
+qlikview
+qlik sense
+sisense
+domo
+metabase
+google data studio
+sql
+nosql
+postgresql
+mysql
+sqlite
+oracle
+sql server
+excel
+google sheets
+spss
+sas
+stata
+r
+python
+exploration de données
+nettoyage de données
+etl
+entrepôt de données
+olap
+outils bi
+outils de reporting
+tableaux de bord
+kpi
+métriques
+analyse
+
+# === LANGUAGES (FR) ===
+anglais
+français
+espagnol
+allemand
+italien
+portugais
+mandarin
+chinois
+cantonais
+japonais
+coréen
+arabe
+russe
+néerlandais
+suédois
+norvégien
+danois
+polonais
+turc
+hindi
+ourdu
+bengali
+vietnamien
+thaï
+bilingue
+trilingue
+multilingue
+
+# === INDUSTRY-SPECIFIC (FR) ===
+santé
+médical
+clinique
+pharmaceutique
+hipaa
+hôtellerie
+gestion hôtelière
+organisation d'événements
+commerce de détail
+fabrication
+chaîne d'approvisionnement
+logistique
+approvisionnement
+gestion des stocks
+gestion d'entrepôt
+e-commerce
+immobilier
+finance
+comptabilité
+comptabilité générale
+quickbooks
+sap
+erp
+crm
+sirh
+paie
+recrutement
+acquisition de talents
+ressources humaines
+rh
+juridique
+gestion de contrats
+conformité
+réglementaire

@@ -1,0 +1,769 @@
+# IT/domain-specific skills
+
+# === PROGRAMMING LANGUAGES ===
+python
+java
+javascript
+typescript
+c
+c#
+c++
+go
+golang
+ruby
+php
+rust
+scala
+kotlin
+swift
+r
+matlab
+perl
+lua
+haskell
+erlang
+elixir
+clojure
+f#
+vb.net
+visual basic
+cobol
+fortran
+assembly
+groovy
+dart
+objective-c
+vba
+powershell
+bash
+shell
+shell scripting
+
+# === FRONTEND FRAMEWORKS & LIBRARIES ===
+react
+reactjs
+react.js
+angular
+vue
+vuejs
+vue.js
+node.js
+nodejs
+next.js
+nextjs
+nuxt.js
+nuxtjs
+svelte
+sveltekit
+jquery
+bootstrap
+tailwind
+tailwind css
+material ui
+mui
+chakra ui
+ant design
+web components
+lit
+polymer
+ember
+ember.js
+backbone
+backbone.js
+meteor
+
+# === BACKEND FRAMEWORKS ===
+django
+flask
+fastapi
+spring
+spring boot
+hibernate
+node.js
+express
+express.js
+nestjs
+koa
+laravel
+symfony
+codeigniter
+ruby on rails
+rails
+sinatra
+asp.net
+asp.net core
+.net
+.net core
+blazor
+phoenix
+gin
+echo
+fiber
+actix
+rocket
+
+# === MOBILE DEVELOPMENT ===
+react native
+flutter
+ionic
+xamarin
+swift
+swiftui
+kotlin
+java
+objective-c
+android
+android studio
+xcode
+cordova
+phonegap
+
+# === WEB TECHNOLOGIES ===
+html
+html5
+css
+css3
+sass
+scss
+less
+stylus
+tsx
+jsx
+webpack
+vite
+parcel
+rollup
+gulp
+grunt
+babel
+esbuild
+turbopack
+webassembly
+wasm
+rest
+restful api
+graphql
+appollo
+grpc
+websockets
+webrtc
+server-sent events
+sse
+json
+xml
+yaml
+soap
+
+# === DATABASES (SQL) ===
+sql
+postgresql
+postgres
+mysql
+mariadb
+sqlite
+oracle
+oracle db
+microsoft sql server
+sql server
+mssql
+t-sql
+pl/sql
+db2
+teradata
+snowflake
+redshift
+bigquery
+synapse
+
+# === DATABASES (NOSQL) ===
+nosql
+mongodb
+mongoose
+redis
+cassandra
+couchdb
+couchbase
+neo4j
+dynamodb
+firebase
+firestore
+realtime database
+ravendb
+arangodb
+rethinkdb
+memcached
+etcd
+
+# === CLOUD PLATFORMS ===
+aws
+amazon web services
+ec2
+s3
+lambda
+ecs
+eks
+rds
+dynamodb
+cloudformation
+elastic beanstalk
+cloudfront
+route 53
+api gateway
+step functions
+sqs
+sns
+kinesis
+
+azure
+microsoft azure
+azure devops
+azure functions
+azure app service
+azure sql
+cosmos db
+azure storage
+azure kubernetes service
+aks
+azure pipelines
+
+gcp
+google cloud platform
+compute engine
+app engine
+cloud functions
+cloud run
+cloud storage
+bigquery
+cloud sql
+firebase
+gke
+cloud build
+
+digitalocean
+heroku
+vercel
+netlify
+render
+fly.io
+railway
+supabase
+aws amplify
+
+# === DEVOPS & CI/CD ===
+docker
+docker compose
+kubernetes
+k8s
+helm
+istio
+kustomize
+argocd
+flux
+terraform
+ansible
+puppet
+chef
+salt
+saltstack
+pulumi
+vagrant
+packer
+
+jenkins
+gitlab ci
+github actions
+circleci
+travis ci
+bitbucket pipelines
+azure pipelines
+bamboo
+teamcity
+harness
+spinnaker
+ci/cd
+continuous integration
+continuous deployment
+continuous delivery
+
+git
+github
+gitlab
+bitbucket
+git flow
+version control
+svn
+mercurial
+
+# === MONITORING & OBSERVABILITY ===
+prometheus
+grafana
+elk
+elk stack
+elasticsearch
+logstash
+kibana
+datadog
+new relic
+splunk
+appinsights
+application insights
+dynatrace
+appdynamics
+jaeger
+zipkin
+opentelemetry
+fluentd
+fluentbit
+loki
+tempo
+mimir
+sentry
+bugsnag
+rollbar
+pagerduty
+opsgenie
+
+# === TESTING ===
+junit
+testng
+pytest
+unittest
+jest
+mocha
+chai
+jasmine
+karma
+cypress
+selenium
+webdriver
+playwright
+puppeteer
+postman
+insomnia
+jmeter
+gatling
+k6
+locust
+sonarqube
+sonarcloud
+eslint
+pylint
+flake8
+black
+prettier
+
+# === DATA SCIENCE & ML ===
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+plotly
+scikit-learn
+sklearn
+tensorflow
+keras
+pytorch
+jax
+xgboost
+lightgbm
+catboost
+jupyter
+jupyter notebook
+jupyterlab
+anaconda
+conda
+spacy
+nltk
+hugging face
+transformers
+langchain
+opencv
+image processing
+computer vision
+nlp
+natural language processing
+machine learning
+deep learning
+neural networks
+reinforcement learning
+tkinter
+pyqt
+pyqt5
+pyqt6
+pyside
+pyside2
+pyside6
+wxpython
+kivy
+pygame
+gui
+qt
+qt designer
+wpf
+winforms
+windows forms
+xaml
+gtk
+gtk+
+electron
+
+# === BIG DATA ===
+spark
+apache spark
+pyspark
+hadoop
+hdfs
+yarn
+mapreduce
+hive
+pig
+presto
+trino
+athena
+kafka
+apache kafka
+flink
+apache flink
+storm
+samza
+airflow
+apache airflow
+looker
+prefect
+dagster
+dbt
+data build tool
+sqoop
+flume
+oozie
+ambari
+cloudera
+hortonworks
+
+# === SECURITY ===
+cybersecurity
+information security
+appsec
+devsecops
+penetration testing
+pen testing
+ethical hacking
+vulnerability assessment
+siem
+ids
+ips
+firewall
+vpn
+soc
+iso 27001
+pci dss
+gdpr
+hitr ustnsec
+owasp
+owasp top 10
+burp suite
+metasploit
+nmap
+wireshark
+kali linux
+osint
+ceh
+cissp
+complia
+encryption
+ssl
+tls
+pki
+oauth
+saml
+jwt
+mfa
+two-factor authentication
+2fa
+
+# === NETWORKING ===
+networking
+tcp/ip
+http
+https
+http/2
+http/3
+dns
+dhcp
+nat
+vlan
+routing
+switching
+load balancing
+cdn
+nginx
+apache
+iis
+haproxy
+traefik
+caddy
+varnish
+squid
+cisco
+juniper
+ccna
+ccnp
+ccie
+vpn
+mpls
+bgp
+ospf
+sdwan
+firewalls
+palo alto
+fortinet
+checkpoint
+
+# === ENTERPRISE SOFTWARE ===
+salesforce
+crm
+sap
+sap erp
+sap hana
+sap s/4hana
+sap fico
+sap mm
+sap sd
+sap abap
+oracle erp
+oracle e-business suite
+microsoft dynamics
+dynamics 365
+crm
+ax
+nav
+sap crm
+servicenow
+workday
+successfactors
+people soft
+jd edwards
+siebel
+epicor
+infor
+netsu ite
+odoo
+zoho
+
+# === MICROSOFT ECOSYSTEM ===
+sharepoint
+sharepoint online
+sharepoint designer
+power platform
+power bi
+power automate
+power apps
+power virtual agents
+power pages
+ms sql server
+ssrs
+ssis
+ssas
+t-sql
+azure
+active directory
+ad
+azure ad
+entra id
+intune
+sccm
+365
+office 365
+microsoft 365
+m365
+exchange
+exchange server
+onedrive
+teams
+
+# === METHODOLOGIES & PRACTICES ===
+agile
+scrum
+kanban
+lean
+devops
+devsecops
+test-driven development
+tdd
+behavior-driven development
+bdd
+domain-driven design
+ddd
+microservices
+service-oriented architecture
+soa
+event-driven architecture
+serverless
+restful
+graphql
+api design
+api development
+api integration
+webhooks
+etl
+elt
+data pipeline
+data engineering
+software architecture
+system design
+design patterns
+solid principles
+clean code
+code review
+pair programming
+
+# === BLOCKCHAIN & WEB3 ===
+blockchain
+ethereum
+solidity
+web3
+web3.js
+ethers.js
+smart contracts
+nft
+defi
+bitcoin
+hyperledger
+solana
+rust
+substrate
+polkadot
+cosmos
+metamask
+wallet
+cryptography
+
+# === GAME DEVELOPMENT ===
+unity
+unreal engine
+ue4
+ue5
+c#
+c++
+godot
+game development
+game design
+3d modeling
+blender
+maya
+3ds max
+substance painter
+unreal
+cocos2d
+phaser
+
+# === IDES & TOOLS ===
+vs code
+visual studio code
+visual studio
+intellij idea
+pycharm
+webstorm
+eclipse
+netbeans
+atom
+sublime text
+vim
+neovim
+emacs
+android studio
+xcode
+postman
+insomnia
+git
+github copilot
+tabnine
+jira
+confluence
+trello
+asana
+monday
+notion
+slack
+microsoft teams
+zoom
+
+# === OTHER TOOLS ===
+npm
+yarn
+pnpm
+pip
+maven
+gradle
+composer
+bundler
+cargo
+nuget
+webpack
+vite
+babel
+cmake
+make
+ant
+regex
+regular expressions
+xml
+json
+yaml
+toml
+markdown
+latex
+
+# === FRENCH EQUIVALENTS ===
+développement web
+développement logiciel
+programmation
+architecture logicielle
+conception logicielle
+intégration continue
+déploiement continu
+apprentissage automatique
+apprentissage profond
+analyse de données
+science des données
+ingénierie des données
+traitement du langage naturel
+vision par ordinateur
+réseaux de neurones
+intelligence artificielle
+ia
+base de données
+base de données relationnelle
+base de données nosql
+infonuagique
+cloud computing
+microservices
+architecture orientée services
+api rest
+api restful
+sécurité informatique
+cybersécurité
+sécurité des applications
+test de pénétration
+piratage éthique
+gestion de version
+contrôle de version
+intégration et déploiement continus
+conteneurisation
+orchestration
+automatisation
+surveillance
+observabilité
+métriques
+journa lisation
+réseau
+routage
+commutation
+équilibrage de charge
+pare-feu
+vpn
+protocol
+protocols
+network protocols
+protocoles réseau

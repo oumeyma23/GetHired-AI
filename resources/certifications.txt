@@ -1,0 +1,46 @@
+# Common professional certifications
+PMP
+PRINCE2
+ITIL
+Scrum Master
+PSM
+PSPO
+CSM
+
+# Cloud
+AWS Solutions Architect
+AWS Developer
+AWS SysOps
+Azure Administrator
+Azure Developer
+Google Professional Cloud Architect
+
+# Azure codes
+AZ-104
+AZ-204
+AZ-305
+AZ-400
+DP-100
+DP-203
+PL-300
+PL-900
+SC-200
+SC-300
+
+# Cisco
+CCNA
+CCNP
+CCIE
+
+# Security
+CISSP
+CISM
+CEH
+CompTIA Security+
+
+# Data/BI
+Tableau Desktop Specialist
+Power BI Data Analyst
+
+# ITSM/Others
+COBIT
